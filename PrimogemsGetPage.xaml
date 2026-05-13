@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GenshinGateKeeperApp.PrimogemsGetPage"
+             BackgroundColor="{StaticResource PageBackground}">
+    <ScrollView>
+        <VerticalStackLayout Spacing="18" Padding="24,32" VerticalOptions="Center">
+            <Label Text="Get Primogems Page" Style="{StaticResource Headline}" />
+
+            <Label Text="It's time to get the primogems, just enter your Player Name and UID!" Style="{StaticResource SubHeadline}" />
+
+            <Border Padding="12,6" HorizontalOptions="Center" WidthRequest="300">
+                <Entry x:Name="entName" Placeholder="Player Name" />
+            </Border>
+            <Border Padding="12,6" HorizontalOptions="Center" WidthRequest="300">
+                <Entry x:Name="entUID" Placeholder="UID (e.g., 810297474...)" />
+            </Border>
+            <Border Padding="12,6" HorizontalOptions="Center" WidthRequest="300">
+                <Entry x:Name="entPrimogems" Placeholder="Enter how many primogems do you want!" />
+            </Border>
+
+            <Button HorizontalOptions="Center" Text="Submit" Clicked="ReceivePrimogems" WidthRequest="220" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
